@@ -80,7 +80,7 @@ npm start
 
 ### Home Dashboard
 The main dashboard displays:
-- **Competitor Selector** - Choose which competitors to analyze
+- **Competitor Selector** - Choose which competitors to analyze the ads of
 - **Ad Feed** - Scrollable list of competitor ads with infinite pagination
 - **Filters** - Search and filter ads by various criteria
 - **Individual Ad Details** - Click any ad card to view detailed analysis and metrics
